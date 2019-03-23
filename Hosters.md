@@ -15,6 +15,7 @@
 * Mittwald
 * Siteground
 * Savvii
+* manitu
 * A2 Hosting
 * OVH
 * Tucows
