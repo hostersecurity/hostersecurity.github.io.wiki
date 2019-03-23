@@ -13,10 +13,10 @@
 * Siteground
 * uberspace
 * Mittwald
-* Hetzner
 * Siteground
 * Savvii
 * A2 Hosting
 * OVH
 * Tucows
 * Raidboxes
+* MediaTemple
