@@ -6,6 +6,8 @@
 * AllInkl
 * hosting.de
 * Strato
+* FastComet
+* Cloudways
 * United Domains
 * Deutsche Telekom
 * Domainfactory
