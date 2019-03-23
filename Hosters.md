@@ -9,3 +9,4 @@
 * United Domains
 * Deutsche Telekom
 * Domainfactory
+* Kinsta
