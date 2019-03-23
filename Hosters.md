@@ -3,3 +3,8 @@
 * InMotion
 * Bluehost
 * DreamHost
+* AllInkl
+* hosting.de
+* Strato
+* United Domains
+* Deutsche Telekom
