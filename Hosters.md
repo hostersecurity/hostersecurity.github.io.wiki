@@ -4,7 +4,7 @@
 * Bluehost
 * DreamHost
 * AllInkl
-* hosting.de (Velogrid, fresh-internet)
+* hosting.de
 * Strato
 * United Domains
 * Deutsche Telekom
@@ -17,3 +17,4 @@
 * Siteground
 * Savvii
 * A2 Hosting
+* OVH
