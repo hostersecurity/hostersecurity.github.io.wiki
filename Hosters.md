@@ -16,3 +16,4 @@
 * Hetzner
 * Siteground
 * Savvii
+* A2 Hosting
