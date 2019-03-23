@@ -18,3 +18,4 @@
 * Savvii
 * A2 Hosting
 * OVH
+* O2 Switch
