@@ -11,4 +11,4 @@
 * Domainfactory
 * Kinsta
 * Siteground
-* WP-Pojects (DE)
+* uberspace
