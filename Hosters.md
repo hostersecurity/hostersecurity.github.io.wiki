@@ -8,3 +8,4 @@
 * Strato
 * United Domains
 * Deutsche Telekom
+* Domainfactory
