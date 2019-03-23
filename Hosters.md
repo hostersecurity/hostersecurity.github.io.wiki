@@ -12,4 +12,6 @@
 * Kinsta
 * Siteground
 * uberspace
-* Raidboxes
+* Mittwald
+* Hetzner
+* Siteground
