@@ -10,3 +10,4 @@
 * Deutsche Telekom
 * Domainfactory
 * Kinsta
+* Siteground
