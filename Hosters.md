@@ -15,3 +15,4 @@
 * Mittwald
 * Hetzner
 * Siteground
+* Savvii
