@@ -12,7 +12,6 @@
 * Deutsche Telekom
 * Domainfactory
 * Kinsta
-* Siteground
 * uberspace
 * Mittwald
 * Siteground
