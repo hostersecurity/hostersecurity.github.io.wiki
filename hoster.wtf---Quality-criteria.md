@@ -1,5 +1,7 @@
 # Hoster.wtf - Cloudfest Hackathon 2019
 
+(this document is also available on [Google Docs](https://docs.google.com/document/d/1_tTC707qOjJGR2-JXZvWXeZUGClj08SmiBcHcqJYyqE/edit?usp=sharing) )
+
 ## Abstract
 Hosting can be very different, especially in the shared hosting environment almost every hosting company has different configuration backend and other configuration and infrastructure stacks. This can be quite challenging for the end-user after ordering shared hosting.
 Although every hosting company offers shared hosting with PHP, MySQL, FTP and SSL certificates the way this is configured to be used with a standard CMS is often very different and complex, even for expierenced users.
