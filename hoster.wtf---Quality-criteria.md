@@ -1,18 +1,5 @@
 # Hoster.wtf - Cloudfest Hackathon 2019
 
-* Abstract
-* What we want to do?
-  * Quality criteria for easy onboarding and configuration of shared hosting packages for content management systems
-* List of quality criteria
-  * Registration process and available plans
-  * Support
-  * Privacy
-  * Security
-  * Technical Stuff
-  * How to measure quality?
-* Hosters we tested
-* Results
-
 ## Abstract
 Hosting can be very different, especially in the shared hosting environment almost every hosting company has different configuration backend and other configuration and infrastructure stacks. This can be quite challenging for the end-user after ordering shared hosting.
 Although every hosting company offers shared hosting with PHP, MySQL, FTP and SSL certificates the way this is configured to be used with a standard CMS is often very different and complex, even for expierenced users.
